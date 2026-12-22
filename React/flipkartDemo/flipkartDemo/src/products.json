@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "Samsung Galaxy Book4",
+    "price": "₹62,490",
+    "image": "laptop1_samsung_galaxy_book4.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Acer Swift Neo",
+    "price": "₹73,490",
+    "image": "laptop2_acer_swift_neo.jpg"
+  },
+  {
+    "id": 3,
+    "name": "ASUS ExpertBook P3",
+    "price": "₹78,990",
+    "image": "laptop3_asus_expertbook_p3.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Lenovo IdeaPad Slim 5",
+    "price": "₹60,830",
+    "image": "laptop4_lenovo_ideapad.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Acer Aspire 14",
+    "price": "₹49,990",
+    "image": "laptop5_acer_aspire_14.jpg"
+  },
+  {
+    "id": 6,
+    "name": "HP Laptop",
+    "price": "₹56,990",
+    "image": "laptop6_hp_laptop.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Dell Laptop",
+    "price": "₹64,990",
+    "image": "laptop7_dell_laptop.jpg"
+  },
+  {
+    "id": 8,
+    "name": "MSI Gaming Laptop",
+    "price": "₹69,990",
+    "image": "laptop8_msi_laptop.jpg"
+  }
+]

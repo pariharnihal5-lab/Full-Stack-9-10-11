@@ -1,0 +1,27 @@
+
+[
+  {
+    "id": 1,
+    "name": "Samsung Galaxy Smartphone",
+    "price": 15999,
+    "image": "phone.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Wireless Headphones",
+    "price": 1499,
+    "image": "headphones.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Smart Watch",
+    "price": 2499,
+    "image": "smartwatch.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Laptop",
+    "price": 45999,
+    "image": "laptop.jpg"
+  }
+]
