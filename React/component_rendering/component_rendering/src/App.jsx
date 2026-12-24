@@ -1,11 +1,16 @@
-import Flipkart from "./Flipkart";
+import Register from "./components/Register";
+import Student from "./components/Student";
+import Home from "./pages/Home";
 
-function App() {
+const App = () => {
   return (
-    <div>
-      <Flipkart />
-    </div>
+    <>
+      <div>App</div>
+      <Register />
+      <Home />
+      <Student />
+    </>
   );
-}
+};
 
 export default App;
