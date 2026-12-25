@@ -1,12 +1,18 @@
 
-import Login from "./pages/Login.jsx";
+import Sample from "./components/Sample";
+import Login from "./pages/Login";
 
-function App() {
+
+const App = () => {
   return (
-    <div>
-      <Login />
-    </div>
+    <>
+      {/* <div>App</div> */}
+      <Sample />
+
+      {/* <Login />
+      <Register/> */}
+    </>
   );
-}
+};
 
 export default App;
