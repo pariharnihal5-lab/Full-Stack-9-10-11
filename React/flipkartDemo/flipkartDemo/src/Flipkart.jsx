@@ -8,7 +8,7 @@ function Flipkart() {
       <header className="sticky top-0 z-20 bg-white shadow-sm">
         <div className="mx-auto flex max-w-7xl flex-wrap items-center gap-4 px-4 py-3">
           <a href="/" className="text-2xl font-extrabold italic tracking-tight text-blue-600">
-            flipkart<span className="text-yellow-500">Demo</span>
+            Temre<span className="text-yellow-500">Kirana</span>
           </a>
 
           <div className="min-w-[220px] flex-1">
